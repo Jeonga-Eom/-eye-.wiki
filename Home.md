@@ -3,7 +3,7 @@
 &emsp; &emsp; &emsp;&emsp;&emsp;&emsp; &emsp; &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[[https://user-images.githubusercontent.com/33215256/55669718-b0337d00-58b5-11e9-9f3a-c896c4ac5beb.png | height =150px]]
 
 &emsp;&emsp; &emsp; &emsp;&emsp;&emsp; &emsp;&emsp;[[https://user-images.githubusercontent.com/33215256/55669733-e8d35680-58b5-11e9-90cb-642477bd9051.PNG | height =80px]]
-
+<br><br>
 #### Lens?
 
 intended to be worn directly on the eye so that you can see the effects of vision correction or beauty.
@@ -19,7 +19,7 @@ Design, the material, Curve rate, oxygen permeability, sunscreen, moisture rate,
 3. There are people who do not receive information about the lens
 
                 -> a plan to build upon these problems
-<br><br>
+<br>
 #### The title
 [[https://user-images.githubusercontent.com/33215256/55669733-e8d35680-58b5-11e9-90cb-642477bd9051.PNG | height =80px]]
 <br><br>
@@ -33,7 +33,7 @@ Design, the material, Curve rate, oxygen permeability, sunscreen, moisture rate,
              &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;        My lens information  
 * Guides you through the correct usage + Frequently Asked Questions
 
-<br><br>
+<br>
 #### Key features(advantages)
 * Only Korean Lens Management App <br>
  &emsp;&emsp; Lens timer: Small font, no Korean support<br>
