@@ -25,6 +25,8 @@ Design, the material, Curve rate, oxygen permeability, sunscreen, moisture rate,
 <br><br>
 
 #### Brief Description
+* Target  :  Lens wearer
+
 * The information of <br>
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;          lenses opening day,<br>
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;          how many days are left?,  
@@ -36,6 +38,10 @@ Design, the material, Curve rate, oxygen permeability, sunscreen, moisture rate,
 * Only Korean Lens Management App <br>
  &emsp;&emsp; Lens timer: Small font, no Korean support<br>
 &emsp;&emsp; Replace Lenses: Inconvenient UI, no Korean support
+* Necessity<br>
+ &emsp;&emsp; Lens wearer often neglect hygiene and health problems
+
+
 
 
 
