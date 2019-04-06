@@ -20,5 +20,15 @@ Design, the material, Curve rate, oxygen permeability, sunscreen, moisture rate,
 
                 -> a plan to build upon these problems
 
+#### The title
+[[https://user-images.githubusercontent.com/33215256/55669733-e8d35680-58b5-11e9-90cb-642477bd9051.PNG | height =80px]]
+
+
+#### Brief Description
+* The information of 
+                       lenses opening day,
+                       how many days are left?,  
+                       My lens information  
+* Guides you through the correct usage + Frequently Asked Questions
 
 
